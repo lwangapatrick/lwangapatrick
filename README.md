@@ -10,7 +10,5 @@ I'm an **AI & Systems Engineer** focused on building fast, reliable, and secure 
 #### Core Stack
 `Go` · `Python` · `TypeScript` · `React` · `FastAPI` · `MongoDB` · `Kubernetes` · `Docker`
 
-<!-- Uncomment this section once zerven is public:
 #### Featured Open Source
 - **[zerven](https://github.com/lwangapatrick/zerven)** — Zero-dependency, zero-OS (`FROM scratch`) static & SPA HTTP server in pure Go stdlib with in-memory runtime `ENV` injection.
--->
